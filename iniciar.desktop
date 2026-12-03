@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Lector de posts
+GenericName=Lectura de Facebook
+Comment=Abre el lector de posts de Facebook
+Exec=sh -c 'cd "$(dirname "$1")" && exec bash ./iniciar.sh' _ %k
+Icon=web-browser
+Terminal=true
+StartupNotify=false
+Categories=Network;WebBrowser;
+Keywords=facebook;lector;posts;rss;

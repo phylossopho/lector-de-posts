@@ -1,0 +1,24 @@
+.dialog {
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-lg);
+  max-width: min(92vw, 720px);
+  max-height: 90vh;
+  overflow: hidden;
+}
+
+.dialogFull {
+  max-width: min(96vw, 1180px);
+  max-height: 92vh;
+  border-color: rgba(255, 255, 255, 0.14);
+  background: #0b0f19;
+  color: #f2f4f7;
+}
+
+.dialog::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(4px);
+}

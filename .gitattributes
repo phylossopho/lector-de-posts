@@ -1,0 +1,12 @@
+# Normaliza los finales de línea: el repositorio guarda siempre LF para que
+# los lanzadores de Linux (iniciar.sh, iniciar.desktop) funcionen al clonar.
+* text=auto eol=lf
+
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.sh    text eol=lf
+*.desktop text eol=lf
+
+*.png   binary
+*.jpg   binary
+*.mp4   binary

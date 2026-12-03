@@ -1,0 +1,106 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  flex: none;
+  user-select: none;
+  line-height: 1;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.video {
+  background: var(--video-soft);
+  color: var(--video-ink);
+}
+
+.image {
+  background: var(--image-soft);
+  color: var(--image-ink);
+}
+
+.text {
+  background: var(--text-soft);
+  color: var(--text-ink);
+}
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--sub);
+  flex: none;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.iconButton:hover {
+  color: var(--ink);
+}
+
+.boxed {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.boxed:hover {
+  background: var(--surface-hover);
+}
+
+.soft {
+  background: var(--surface-inset);
+}
+
+.soft:hover {
+  background: var(--surface-hover);
+}
+
+.ghost {
+  background: transparent;
+}
+
+.ghost:hover {
+  background: var(--surface-hover);
+}
+
+.iconButtonActive {
+  color: var(--accent);
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  border-top-color: var(--accent);
+  animation: spin 0.8s linear infinite;
+  flex: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

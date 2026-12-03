@@ -1,0 +1,21 @@
+# Dependencias (se reinstalan con `npm install`; varían según el sistema operativo)
+node_modules/
+
+# Compilación y cachés de Vite
+dist/
+.vite/
+.vite-temp/
+*.local
+
+# Configuración local de herramientas / del editor
+opencode.json
+.vscode/
+.idea/
+
+# Restos de pruebas puntuales
+.perm-test
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini

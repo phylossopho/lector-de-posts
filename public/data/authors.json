@@ -1,0 +1,34 @@
+[
+  {
+    "id": "maria",
+    "name": "María Fernández",
+    "initials": "MF",
+    "color": "#7A5AF8",
+    "verified": true
+  },
+  {
+    "id": "carlos",
+    "name": "Carlos Ruiz",
+    "initials": "CR",
+    "color": "#F79009"
+  },
+  {
+    "id": "ana",
+    "name": "La Cocina de Ana",
+    "initials": "CA",
+    "color": "#EE46BC"
+  },
+  {
+    "id": "tech",
+    "name": "Tech Daily",
+    "initials": "TD",
+    "color": "#15B79E",
+    "verified": true
+  },
+  {
+    "id": "viajes",
+    "name": "Viajes & Rutas",
+    "initials": "VR",
+    "color": "#1877F2"
+  }
+]

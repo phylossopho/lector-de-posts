@@ -1,0 +1,530 @@
+.detail {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+}
+
+/* ---------- Barra superior ---------- */
+
+.topbar {
+  flex: none;
+  min-height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.topLeft {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.back {
+  display: none;
+}
+
+.crumbLink {
+  color: var(--muted);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.crumbLink:hover {
+  color: var(--accent);
+}
+
+.crumbSep {
+  color: var(--faint);
+}
+
+.crumbCurrent {
+  color: var(--sub);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.readonlyChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-3);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.menuWrap {
+  position: relative;
+  display: flex;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 208px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 40;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--sub);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.menuItem:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.menuDivider {
+  height: 1px;
+  margin: 4px 6px;
+  background: var(--border);
+}
+
+.openFb {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.openFb:hover {
+  background: var(--accent-strong);
+}
+
+/* ---------- Contenido ---------- */
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.content {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 22px 32px 48px;
+}
+
+.authorRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.authorText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.nameLine {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.authorName {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.verified {
+  flex: none;
+}
+
+.authorMeta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.readState {
+  color: var(--muted);
+}
+
+.unreadState {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.profileBtn {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 14px;
+  margin-left: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--sub);
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.profileBtn:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.title {
+  margin-top: 22px;
+  font-size: 26px;
+  line-height: 1.28;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.body p {
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--sub);
+  text-wrap: pretty;
+}
+
+.highlight {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-border);
+  border-left: 3px solid var(--orange);
+  border-radius: 10px;
+}
+
+.highlightLabel {
+  display: block;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--warn-ink);
+}
+
+.highlightText {
+  margin-top: 6px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--warn-text);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.tag {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.engagement {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.reactions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.reactionIcon {
+  color: var(--red);
+}
+
+.engagementMeta {
+  font-size: 11.5px;
+  color: var(--muted);
+  text-align: right;
+}
+
+.actionsRow {
+  display: flex;
+  gap: 4px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.action {
+  flex: 1;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-sm);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--sub);
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.action:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.comments {
+  display: flex;
+  flex-direction: column;
+}
+
+.comment {
+  display: flex;
+  gap: 10px;
+  padding: 13px 0;
+}
+
+.commentBody {
+  min-width: 0;
+  flex: 1;
+}
+
+.commentHead {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.commentAuthor {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.commentTime {
+  font-size: 11px;
+  color: var(--faint);
+}
+
+.commentText {
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--sub);
+}
+
+.commentActions {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.allComments {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.allComments:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Estado vacío ---------- */
+
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  padding: 40px;
+}
+
+.emptyIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  color: var(--faint);
+  display: grid;
+  place-items: center;
+  margin-bottom: 4px;
+}
+
+.emptyTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.emptyText {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 280px;
+}
+
+/* ---------- Adaptación ---------- */
+
+@media (max-width: 1180px) {
+  .content {
+    padding: 20px 24px 40px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .readonlyChip {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    padding: 0 14px;
+  }
+
+  .crumbCurrent,
+  .crumbSep {
+    display: none;
+  }
+
+  .content {
+    padding: 18px 20px 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .back {
+    display: inline-flex;
+  }
+
+  .crumbs {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .openFb span {
+    display: none;
+  }
+
+  .openFb {
+    width: 32px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .profileBtn {
+    display: none;
+  }
+
+  .title {
+    font-size: 21px;
+  }
+
+  .engagement {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .engagementMeta {
+    text-align: left;
+  }
+
+  .action span {
+    display: none;
+  }
+}
