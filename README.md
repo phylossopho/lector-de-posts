@@ -16,6 +16,8 @@ Aplicación web de escritorio para **leer** publicaciones públicas de Facebook 
 Requisitos: **Node.js 20.19+ o 22.12+** (probado con Node 26) y npm.
 
 ```bash
+git clone https://github.com/phylossopho/lector-de-posts.git
+cd lector-de-posts
 npm install
 npm run dev        # http://localhost:5173
 ```
